@@ -80,9 +80,9 @@ Ejecutar los cuadernos de Jupyter en el orden indicado, desde el procesamiento d
 
 ## Autoras
 
-- Constanza Vega
 - Francisca Licandeo
 - Rocío Sánchez
+- Constanza Vega
 
 Departamento de Física  
 Universidad de Concepción, Chile.
