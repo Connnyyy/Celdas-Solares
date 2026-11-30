@@ -9,10 +9,6 @@ considerando el efecto de la inclinación y las distintas condiciones de irradia
 
 Para la simulación se utilizan mediciones experimentales y datos horarios de irradiancia solar obtenidos de PVGIS para Concepción, Chile, durante el año 2023.
 
-## Objetivo
-
-Estudiar y comparar el comportamiento fotovoltaico de ambas celdas bajo distintas inclinaciones fijas, estimando su generación eléctrica y eficiencia anual y estacional.
-
 ## Metodología computacional
 
 ```mermaid
@@ -26,7 +22,7 @@ flowchart TD
     E --> F
 ```
 
-### Métodos numéricos
+### Métodos numéricos utilizados
 
 - Interpolación lineal mediante el método de Lagrange.
 - Extrapolación proporcional.
@@ -40,23 +36,6 @@ flowchart TD
 - `2_silicio.ipynb`: Caracterización experimental y simulación de la celda de silicio.
 - `3_maqui.ipynb`: Caracterización experimental y simulación de la celda sensibilizada con maqui.
 - `4_comparacion.ipynb`: Comparación y representación gráfica de los resultados.
-
-## Resultados principales
-
-| Parámetro | Silicio | Maqui |
-|---|---:|---:|
-| Área activa (cm²) | 4 | 1,5 |
-| Inclinación de máxima generación (°) | 30 | 30 |
-| Máxima energía anual (Wh) | 101.1005 | 0.2537 |
-| Máxima eficiencia anual (%) | 12.5380 | 0.0819 |
-| Inclinación de máxima eficiencia (°) | 60 | 30 |
-
-Los resultados numéricos completos se encuentran disponibles
-en la carpeta [Resultados](Resultados/), mientras que las
-representaciones gráficas se encuentran en [Figuras](Figuras/).
-
-Los procedimientos de cálculo se encuentran documentados
-en los respectivos cuadernos de Jupyter.
 
 ## Herramientas utilizadas
 
