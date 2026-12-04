@@ -1,4 +1,4 @@
-muestra,angulo_laboratorio_deg,inclinacion_horizontal_deg,G_W_m2,area_cm2,Isc_reportada_A,Voc_V,Vmax_V,Imax_reportada,FF,eficiencia_reportada_pct
+muestra,angulo_laboratorio_deg,inclinacion_horizontal_deg,G_W_m2,area_cm2,Isc_reportada,Voc_V,Vmax_V,Imax_reportada,FF,eficiencia_reportada_pct
 0-1,0,90,1000,4,0.007508,0.48485,0.36665,0.006444,0.649046,0.590673
 0-2,0,90,850,4,0.004887,0.4586,0.35355,0.00405,0.641128,0.358853
 0-3,0,90,700,4,0.003653,0.44545,0.3404,0.002976,0.622549,0.253258
