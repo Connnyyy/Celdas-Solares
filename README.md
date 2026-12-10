@@ -25,10 +25,12 @@ flowchart TD
 ### Métodos numéricos utilizados
 
 - Interpolación lineal mediante el método de Lagrange.
-- Extrapolación proporcional.
+- Extrapolación no lineal mediante una ley de potencia para irradiancias inferiores a 700 W/m².
+- Extrapolación proporcional para irradiancias superiores a 1000 W/m².
 - Integración numérica mediante el método de los rectángulos.
 - Evaluación del error de interpolación.
 - Análisis de sensibilidad.
+- Propagación de incertidumbres de la eficiencia y energía estimadas.
 
 ### Cuadernos de Jupyter
 
